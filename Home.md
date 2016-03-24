@@ -15,3 +15,6 @@ Before you start the script (after installing PIGPIOD) you need to run:
 to start it as a daemon.
 Set the IP-Address and Port in the Script to your local Settings.
 
+Here's how to wire it, in my case i used **STP16NF06L Mosfets** (The RGB-Led in this Picture can be replaced by a RGB-Led Strip):
+
+![](https://github.com/simondankelmann/LED-Server/blob/master/Server-Setup.png)
